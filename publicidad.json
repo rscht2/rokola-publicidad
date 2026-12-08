@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T15:15:03.558Z",
+  "actualizado": "2026-12-08T15:25:55.091Z",
   "anuncios": [
     {
       "id": "alerta-vial-dve8",
@@ -16,6 +16,13 @@
       "activo": true,
       "imagen": "viatempus-eaow-mxeubytf.jpg",
       "enlace": "https://play.google.com/store/apps/details?id=com.routetimer"
+    },
+    {
+      "id": "anuncio-gqtn",
+      "lugar": "monitor",
+      "titulo": "",
+      "activo": true,
+      "imagen": "anuncio-gqtn-mxeupxyu.jpg"
     }
   ]
 }
