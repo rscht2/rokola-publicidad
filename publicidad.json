@@ -1,4 +1,13 @@
 {
-  "actualizado": "2026-12-07T23:59:05.744Z",
-  "anuncios": []
+  "actualizado": "2026-12-08T00:01:12.388Z",
+  "anuncios": [
+    {
+      "id": "alerta-vial-dve8",
+      "lugar": "celular",
+      "titulo": "Alerta vial",
+      "activo": true,
+      "imagen": "alerta-vial-dve8-mxdxoqhu.jpg",
+      "enlace": "https://play.google.com/store/apps/details?id=com.pacostilla.app"
+    }
+  ]
 }
