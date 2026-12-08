@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T15:25:55.091Z",
+  "actualizado": "2026-12-08T15:26:12.622Z",
   "anuncios": [
     {
       "id": "alerta-vial-dve8",
@@ -20,7 +20,7 @@
     {
       "id": "anuncio-gqtn",
       "lugar": "monitor",
-      "titulo": "",
+      "titulo": "Alerta vial",
       "activo": true,
       "imagen": "anuncio-gqtn-mxeupxyu.jpg"
     }
